@@ -27,3 +27,6 @@ Homestead.yaml
 Thumbs.db
 
 *.sql
+
+env_tambahan.txt
+config_services_tambahan.php.txt
